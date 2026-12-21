@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SOXL / SOX Intraday Report — 2026-12-21</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+  :root {
+    --bg: #0f1419;
+    --card: #1a2332;
+    --text: #e6edf3;
+    --muted: #8b949e;
+    --blue: #1f6feb;
+    --orange: #f0883e;
+    --green: #3fb950;
+    --red: #f85149;
+    --border: #30363d;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding: 20px;
+  }
+  .header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+  }
+  .badge {
+    background: var(--blue);
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+  }
+  h1 { margin: 0; font-size: 28px; }
+  .meta { color: var(--muted); font-size: 14px; margin-bottom: 20px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-bottom: 24px; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px;
+  }
+  .card h3 { margin: 0 0 8px 0; font-size: 16px; color: var(--muted); }
+  .price { font-size: 32px; font-weight: 700; }
+  .change.neg { color: var(--red); }
+  .change.pos { color: var(--green); }
+  .levels { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 16px 0; }
+  .level-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px;
+    text-align: center;
+  }
+  .level-card.bull-pivot {
+    border-bottom: 3px solid var(--orange);
+  }
+  .level-card .label { font-size: 12px; color: var(--muted); }
+  .level-card .value { font-size: 20px; font-weight: 700; }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+  th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); }
+  th { color: var(--muted); font-weight: 600; }
+  .chart-container { background: var(--card); border-radius: 8px; padding: 16px; margin: 20px 0; height: 400px; }
+  .section { margin: 32px 0; }
+  .note { color: var(--muted); font-size: 13px; font-style: italic; }
+  .neg { color: var(--red); }
+  .pos { color: var(--green); }
+</style>
+</head>
+<body>
+<div class="header">
+  <span class="badge">INTRADAY</span>
+  <h1>SOXL / SOX Intraday Report</h1>
+</div>
+<div class="meta">Monday, December 21, 2026 · ~10:15 AM MST · Market open · Data delayed ~15 min</div>
+
+<div class="grid">
+  <div class="card">
+    <h3>SOXL (3x SOX)</h3>
+    <div class="price">$42.00</div>
+    <div class="change neg">−$3.27 (−7.2%)</div>
+    <div>Open $44.71 · H $45.10 · L $41.17 · Prev $45.27</div>
+  </div>
+  <div class="card">
+    <h3>SOX Index</h3>
+    <div class="price">9,960</div>
+    <div class="change neg">−234 (−2.3%)</div>
+    <div>Prev close 10,194.41 · Day range 9,919–10,202</div>
+  </div>
+  <div class="card">
+    <h3>Implication</h3>
+    <div>Broad semiconductor weakness. SOX −2.3% led by AMD/ASML/MU; NVDA/AVGO relatively resilient. SOXL 3x leverage amplifying the decline. Concentration risk remains high in top names.</div>
+  </div>
+</div>
+
+<div class="section">
+  <h2>Top Components — Intraday Moves</h2>
+  <table>
+    <thead>
+      <tr><th>Ticker</th><th>Price</th><th>1D %</th><th>Approx SOX Wt</th><th>Notes</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>NVDA</td><td>141.40</td><td class="pos">+0.1%</td><td>~11.5%</td><td>Largest weight, holding up</td></tr>
+      <tr><td>AVGO</td><td>392.30</td><td class="pos">+0.5%</td><td>~9.0%</td><td>Resilient</td></tr>
+      <tr><td>MU</td><td>795.00</td><td class="neg">−1.4%</td><td>~8.0%</td><td>Memory lagging</td></tr>
+      <tr><td>AMD</td><td>496.50</td><td class="neg">−3.2%</td><td>~4.8%</td><td>Biggest drag</td></tr>
+      <tr><td>TSM</td><td>354.80</td><td class="neg">−0.1%</td><td>~4.1%</td><td>Flat</td></tr>
+      <tr><td>INTC</td><td>57.50</td><td class="neg">−2.2%</td><td>~4.9%</td><td>Underperforming</td></tr>
+      <tr><td>ASML</td><td>1,390</td><td class="neg">−3.1%</td><td>~4.5%</td><td>Equipment weak</td></tr>
+      <tr><td>AMAT</td><td>~328</td><td class="neg">−1.5%</td><td>~4.1%</td><td>Est.</td></tr>
+    </tbody>
+  </table>
+  <p class="note">Weights approximate from recent Nasdaq fact sheets (caps: top 12/10/8%, others ≤4%). Intraday % are approximate mid-morning values. Top 3 often >25% combined weight.</p>
+</div>
+
+<div class="section">
+  <h2>Key Levels</h2>
+  <p>Classic pivots from most recent confirmed bar: <strong>Dec 18, 2026</strong> H 45.47 / L 40.38 / C 45.27.</p>
+  <div class="levels">
+    <div class="level-card"><div class="label">S2</div><div class="value">38.62</div></div>
+    <div class="level-card"><div class="label">S1</div><div class="value">41.95</div></div>
+    <div class="level-card bull-pivot"><div class="label">Bull Pivot (P)</div><div class="value">43.71</div></div>
+    <div class="level-card"><div class="label">R1</div><div class="value">47.04</div></div>
+    <div class="level-card"><div class="label">R2</div><div class="value">48.80</div></div>
+  </div>
+  <p>Nearest swing low: ~30.12 (Dec 15). Nearest swing high: ~45.73 (Dec 17). Current price trading near S1; loss of 41.17 day low risks deeper test toward 38.62 / prior swing area.</p>
+  <p class="note">Pivot = (H+L+C)/3; R1 = 2P−L; S1 = 2P−H; R2 = P+(H−L); S2 = P−(H−L). Source bar labeled above.</p>
+</div>
+
+<div class="section">
+  <h2>The Wheel Notebook — Balanced Puts</h2>
+  <p>Representative OTM put strikes in the Balanced range (delta roughly −0.25 to −0.35) vs current ~$42. Based on recent Dec 24 chain data / estimates (high IV ~135-140%). For reference only — not a recommendation. Align with current S/R.</p>
+  <table>
+    <thead>
+      <tr><th>Strike</th><th>Premium (est.)</th><th>POP (approx)</th><th>Delta (approx)</th><th>Notes</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>38</td><td>0.72</td><td>~75%</td><td>−0.28</td><td>OTM, near S2 area</td></tr>
+      <tr><td>39</td><td>0.95</td><td>~68%</td><td>−0.32</td><td>Balanced sweet spot</td></tr>
+      <tr><td>40</td><td>1.22</td><td>~60%</td><td>−0.38</td><td>Slightly higher delta</td></tr>
+    </tbody>
+  </table>
+  <p class="note">Estimated from mid-morning Dec 21 Yahoo/options data for Dec 24 expiration. Live chain preferred; premiums move with price and IV. POP is rough probability of profit for short puts. Margin lock not a loss — size accordingly.</p>
+</div>
+
+<div class="chart-container">
+  <canvas id="soxlChart"></canvas>
+</div>
+<p class="note">Chart: Current Week + Prior Friday. Final point is live mid-morning price.</p>
+
+<script>
+const ctx = document.getElementById('soxlChart').getContext('2d');
+new Chart(ctx, {
+  type: 'line',
+  data: {
+    labels: ['Fri Dec 18 Close', 'Mon Dec 21 Current'],
+    datasets: [{
+      label: 'SOXL',
+      data: [45.27, 42.00],
+      borderColor: '#58a6ff',
+      backgroundColor: 'rgba(88, 166, 255, 0.1)',
+      tension: 0.1,
+      pointRadius: 6,
+      pointBackgroundColor: '#58a6ff'
+    }]
+  },
+  options: {
+    responsive: true,
+    maintainAspectRatio: false,
+    plugins: {
+      title: { display: true, text: 'SOXL — Current Week + Prior Friday', color: '#e6edf3' },
+      legend: { labels: { color: '#e6edf3' } },
+      annotation: {} // levels as horizontal lines via scales or manual
+    },
+    scales: {
+      x: { ticks: { color: '#8b949e' }, grid: { color: '#30363d' } },
+      y: { ticks: { color: '#8b949e' }, grid: { color: '#30363d' }, min: 35, max: 50 }
+    }
+  },
+  plugins: [{
+    id: 'levels',
+    afterDraw: (chart) => {
+      const { ctx, chartArea: { left, right }, scales: { y } } = chart;
+      const levels = [
+        { y: 43.71, color: '#f0883e', label: 'P 43.71' },
+        { y: 41.95, color: '#3fb950', label: 'S1 41.95' },
+        { y: 47.04, color: '#f85149', label: 'R1 47.04' }
+      ];
+      levels.forEach(l => {
+        const yPos = y.getPixelForValue(l.y);
+        ctx.save();
+        ctx.strokeStyle = l.color;
+        ctx.lineWidth = 1;
+        ctx.setLineDash([5, 5]);
+        ctx.beginPath();
+        ctx.moveTo(left, yPos);
+        ctx.lineTo(right, yPos);
+        ctx.stroke();
+        ctx.fillStyle = l.color;
+        ctx.font = '12px sans-serif';
+        ctx.fillText(l.label, right - 80, yPos - 4);
+        ctx.restore();
+      });
+    }
+  }]
+});
+</script>
+</body>
+</html>
