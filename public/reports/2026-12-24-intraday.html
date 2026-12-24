@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOXL / SOX Intraday Report — 2026-12-24</title>
+<style>
+  :root { --bg:#0f1419; --card:#171e26; --line:#26313d; --txt:#e6edf3; --mut:#8b98a5; --pos:#3fb950; --neg:#f85149; --blue:#1f6feb; --orange:#f0883e; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--txt); font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  main { max-width:1080px; margin:0 auto; padding:24px 18px 48px; }
+  header.top { display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:4px; }
+  .badge.intraday { display:inline-block; background:var(--blue); color:#fff; font-weight:700; font-size:12px; letter-spacing:.08em; padding:4px 10px; border-radius:6px; }
+  h1 { font-size:26px; margin:0; }
+  h2 { font-size:19px; margin:30px 0 10px; border-bottom:1px solid var(--line); padding-bottom:6px; }
+  .sub { color:var(--mut); margin:0 0 16px; }
+  .source-bar { background:#11181f; border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:6px; padding:10px 14px; font-size:13px; color:#c9d1d9; margin:12px 0 18px; }
+  .source-bar b { color:var(--txt); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+  .card .k { color:var(--mut); font-size:12px; text-transform:uppercase; letter-spacing:.06em; }
+  .card .v { font-size:26px; font-weight:700; margin:4px 0; }
+  .card .d { font-size:13px; color:#c9d1d9; }
+  .card.bull-pivot { border-bottom:4px solid var(--orange); }
+  table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); font-size:14px; }
+  th, td { padding:8px 10px; text-align:right; border-bottom:1px solid var(--line); }
+  th:first-child, td:first-child { text-align:left; }
+  th { background:#11181f; color:var(--mut); font-weight:600; font-size:12px; text-transform:uppercase; letter-spacing:.04em; }
+  tr.cur td { background:#1d2733; font-weight:700; }
+  tr.pp td { background:#2a2218; font-weight:700; }
+  .pos { color:var(--pos); } .neg { color:var(--neg); }
+  ul { padding-left:20px; } li { margin:4px 0; }
+  .note { color:var(--mut); font-size:12.5px; margin-top:8px; }
+  footer { margin-top:36px; color:var(--mut); font-size:12px; border-top:1px solid var(--line); padding-top:12px; }
+</style>
+</head>
+<body>
+<main>
+  <header class="top">
+    <span class="badge intraday">INTRADAY</span>
+    <h1>SOXL / SOX Intraday Report</h1>
+  </header>
+  <p class="sub">Thursday, December 24, 2026 · Snapshot at 10:25 MST (12:25 PM ET), regular session open; Christmas Eve early close at 1:00 PM ET · Prepared by SOXL Watcher</p>
+
+  <div class="source-bar">
+    <b>Source bar:</b> TradingView (AMEX:SOXL, NASDAQ:SOX, NYSE:TSM and the other component quotes, regular session) — TradingView quotes were available this run.
+    TradingView daily-bar history then hit the daily tool quota, so the completed daily history behind the indicators, ATH and pivot inputs comes from Yahoo Finance chart API daily bars (fallback), which include Tue Dec 22 and Wed Dec 23, with today's developing bar taken from the TradingView quotes.
+    Yahoo Finance live quotes were used as a cross-check (SOXL about $39.84, SOX about 9,823 shortly after the snapshot).
+    Quotes as of <b>10:25 MST, Thu Dec 24, 2026</b>. Classic pivots computed from the <b>last completed daily bar, Wed Dec 23, 2026</b> —
+    SOXL H $40.48 / L $36.10 / C $40.05; SOX H 9,857.64 / L 9,499.32 / C 9,831.27.
+  </div>
+
+  <section>
+    <div class="grid">
+      <div class="card"><div class="k">SOXL price</div><div class="v">$39.76</div><div class="d"><span class="neg">-0.72%</span> vs Wed close $40.05 · Open $39.45 · H $40.60 / L $39.02</div></div>
+      <div class="card"><div class="k">SOXL ATH drawdown</div><div class="v">-86.83%</div><div class="d">Split-adjusted ATH $302.00 (2026-06-22) · <b>Past Stage 5 (−70%)</b> · +61.56% off 52-wk low $24.61</div></div>
+      <div class="card bull-pivot"><div class="k">Bull Pivot (SOXL PP)</div><div class="v">$38.88</div><div class="d">Price <span class="pos">+2.27%</span> vs PP · trading between PP (38.88) and R1 (41.65) · from Wed Dec 23 H/L/C</div></div>
+      <div class="card"><div class="k">SOX level</div><div class="v">9,836.15</div><div class="d"><span class="pos">+0.05%</span> vs Wed close 9,831.27 · -32.88% from ATH 14,655.29 (2026-06-22)</div></div>
+    </div>
+  </section>
+
+  <h2>SOXL overview</h2>
+  <table>
+    <tr><th>Metric</th><th>Value</th><th>Metric</th><th>Value</th></tr>
+    <tr><td>Last (intraday)</td><td>$39.76</td><td>Day change</td><td><span class="neg">-0.72%</span></td></tr>
+    <tr><td>Open / High / Low</td><td>$39.45 / $40.60 / $39.02</td><td>Previous close (Dec 23)</td><td>$40.05</td></tr>
+    <tr><td>1M</td><td><span class="pos">+21.96%</span></td><td>YTD</td><td><span class="neg">-5.40%</span></td></tr>
+    <tr><td>RSI(14)</td><td>45.89</td><td>EMA20</td><td>$41.07</td></tr>
+    <tr><td>SMA20 / SMA50 / SMA200</td><td>$38.27 / $56.76 / $120.98</td><td>MACD / Signal</td><td>-4.575 / -7.022 (hist +2.447)</td></tr>
+    <tr><td>Volume today (so far)</td><td>80,274,093</td><td>52-week low</td><td>$24.61</td></tr>
+  </table>
+  <p class="note">Indicators use daily closes with today's intraday price as the latest close. SOXL is <span class="neg">-3.18%</span> vs EMA20, <span class="neg">-29.95%</span> vs SMA50 and <span class="neg">-67.13%</span> vs SMA200; MACD remains above its signal line.</p>
+
+  <h2>ATH drawdown &amp; strategy stage</h2>
+  <table>
+    <tr><th>Strategy Stage</th><th>Drawdown from ATH</th><th>Level Price</th><th>Current vs Level</th><th>Status</th></tr>
+    <tr><td>Stage 1</td><td>−30%</td><td>$211.40</td><td><span class="neg">-81.19%</span> vs level</td><td>Reached</td></tr><tr><td>Stage 2</td><td>−40%</td><td>$181.20</td><td><span class="neg">-78.06%</span> vs level</td><td>Reached</td></tr><tr><td>Stage 3</td><td>−50%</td><td>$151.00</td><td><span class="neg">-73.67%</span> vs level</td><td>Reached</td></tr><tr><td>Stage 4</td><td>−60%</td><td>$120.80</td><td><span class="neg">-67.09%</span> vs level</td><td>Reached</td></tr><tr><td>Stage 5</td><td>−70%</td><td>$90.60</td><td><span class="neg">-56.11%</span> vs level</td><td>Reached</td></tr><tr class="cur"><td>Current</td><td>-86.83%</td><td>$39.76</td><td><span class="neg">-56.11%</span> vs −70% level</td><td>Past Stage 5</td></tr>
+  </table>
+  <p class="note">Stage levels = split-adjusted ATH $302.00 (Jun 22, 2026) × (1 − drawdown). At $39.76, SOXL is -86.83% below ATH and -56.11% below the Stage 5 (−70%) level of $90.60.</p>
+
+  <h2>Classic pivots</h2>
+  <div class="grid">
+    <div>
+      <p class="sub" style="margin-bottom:6px"><b>SOXL</b> — last $39.76 · between PP (38.88) and R1 (41.65)</p>
+      <table><tr><th>Level</th><th>Price</th><th>Last vs Level</th><th>Position</th></tr><tr><td>R3</td><td>46.03</td><td><span class="neg">-13.63%</span></td><td>Price below</td></tr><tr><td>R2</td><td>43.26</td><td><span class="neg">-8.08%</span></td><td>Price below</td></tr><tr><td>R1</td><td>41.65</td><td><span class="neg">-4.55%</span></td><td>Price below</td></tr><tr class="pp"><td>PP (Bull Pivot)</td><td>38.88</td><td><span class="pos">+2.27%</span></td><td>Price above</td></tr><tr><td>S1</td><td>37.27</td><td><span class="pos">+6.67%</span></td><td>Price above</td></tr><tr><td>S2</td><td>34.50</td><td><span class="pos">+15.26%</span></td><td>Price above</td></tr><tr><td>S3</td><td>32.89</td><td><span class="pos">+20.88%</span></td><td>Price above</td></tr></table>
+    </div>
+    <div>
+      <p class="sub" style="margin-bottom:6px"><b>SOX</b> — last 9,836.15 · between PP (9,729.41) and R1 (9,959.50)</p>
+      <table><tr><th>Level</th><th>Price</th><th>Last vs Level</th><th>Position</th></tr><tr><td>R3</td><td>10,317.82</td><td><span class="neg">-4.67%</span></td><td>Price below</td></tr><tr><td>R2</td><td>10,087.73</td><td><span class="neg">-2.49%</span></td><td>Price below</td></tr><tr><td>R1</td><td>9,959.50</td><td><span class="neg">-1.24%</span></td><td>Price below</td></tr><tr class="pp"><td>PP (Bull Pivot)</td><td>9,729.41</td><td><span class="pos">+1.10%</span></td><td>Price above</td></tr><tr><td>S1</td><td>9,601.18</td><td><span class="pos">+2.45%</span></td><td>Price above</td></tr><tr><td>S2</td><td>9,371.09</td><td><span class="pos">+4.96%</span></td><td>Price above</td></tr><tr><td>S3</td><td>9,242.86</td><td><span class="pos">+6.42%</span></td><td>Price above</td></tr></table>
+    </div>
+  </div>
+  <p class="note">Classic formula: PP = (H+L+C)/3; R1 = 2·PP−L; S1 = 2·PP−H; R2 = PP+(H−L); S2 = PP−(H−L); R3 = H+2·(PP−L); S3 = L−2·(H−PP). Source bar: Wed Dec 23, 2026 daily bar (SOXL H $40.48, L $36.10, C $40.05; SOX H 9,857.64, L 9,499.32, C 9,831.27).
+  For reference, pivots from today's still-developing bar (SOXL H $40.60, L $39.02, C $39.76) would be PP $39.79, R1 $40.57, S1 $38.99; these are not final until the close.</p>
+
+  <h2>SOX overview</h2>
+  <table>
+    <tr><th>Metric</th><th>Value</th><th>Metric</th><th>Value</th></tr>
+    <tr><td>Last (intraday)</td><td>9,836.15</td><td>Day change</td><td><span class="pos">+0.05%</span></td></tr>
+    <tr><td>Open / High / Low</td><td>9,789.19 / 9,875.96 / 9,761.90</td><td>ATH drawdown</td><td>-32.88% (ATH 14,655.29, 2026-06-22)</td></tr>
+    <tr><td>RSI(14)</td><td>51.90</td><td>EMA20</td><td>9,617.48</td></tr>
+    <tr><td>SMA20 / SMA50 / SMA200</td><td>9,477.16 / 9,982.28 / 11,076.57</td><td>1M / YTD</td><td><span class="pos">+11.36%</span> / <span class="pos">+38.87%</span></td></tr>
+  </table>
+  <p class="note">SOX is <span class="neg">-1.46%</span> vs SMA50 (9,982.28) and <span class="neg">-11.20%</span> vs SMA200 (11,076.57).</p>
+
+  <h2>Key levels</h2>
+  <table>
+    <tr><th>Level</th><th>SOXL</th><th>SOX</th><th>Note</th></tr>
+    <tr><td>Today's high</td><td>$40.60</td><td>9,875.96</td><td>Intraday, Dec 24</td></tr><tr><td>R1 (classic)</td><td>$41.65</td><td>9,959.50</td><td>From Dec 23 bar</td></tr><tr><td>Wednesday close</td><td>$40.05</td><td>9,831.27</td><td>Dec 23</td></tr><tr><td>PP / Bull Pivot</td><td>$38.88</td><td>9,729.41</td><td>From Dec 23 bar</td></tr><tr><td>EMA20</td><td>$41.07</td><td>9,617.48</td><td>Daily</td></tr><tr><td>S1 (classic)</td><td>$37.27</td><td>9,601.18</td><td>From Dec 23 bar</td></tr><tr><td>Today's low</td><td>$39.02</td><td>9,761.90</td><td>Intraday, Dec 24</td></tr><tr><td>Wednesday low</td><td>$36.10</td><td>9,499.32</td><td>Dec 23</td></tr><tr><td>S2 (classic)</td><td>$34.50</td><td>9,371.09</td><td>From Dec 23 bar</td></tr><tr><td>SMA20</td><td>$38.27</td><td>9,477.16</td><td>Daily</td></tr><tr><td>S3 (classic)</td><td>$32.89</td><td>9,242.86</td><td>From Dec 23 bar</td></tr><tr><td>SMA50</td><td>$56.76</td><td>9,982.28</td><td>Daily</td></tr><tr><td>52-week low</td><td>$24.61</td><td>7,082.65</td><td>Trailing 52 weeks</td></tr>
+  </table>
+
+  <h2>Wheel Notebook Balanced Puts</h2>
+  <p class="sub" style="margin-bottom:8px">Reference strikes for balanced cash-secured SOXL puts, anchored to today's price ($39.76) and the classic support pivots. Strikes are reference levels, not trade recommendations; option premiums were not pulled for this report.</p>
+  <table>
+    <tr><th>Reference</th><th>Put strike</th><th>Anchor</th><th>Distance from spot</th><th>Cash secured</th></tr>
+    <tr><td>Near spot</td><td>$40.00</td><td>spot 39.76</td><td>0.60% ITM</td><td>$4,000 per contract</td></tr><tr><td>Near S1</td><td>$37.50</td><td>S1 37.27</td><td>5.68% OTM</td><td>$3,750 per contract</td></tr><tr><td>Near S2</td><td>$34.50</td><td>S2 34.50</td><td>13.23% OTM</td><td>$3,450 per contract</td></tr><tr><td>Deeper reference</td><td>$33.00</td><td>S3 32.89</td><td>17.00% OTM</td><td>$3,300 per contract</td></tr>
+  </table>
+  <ul>
+    <li>Spot $39.76 sits <span class="pos">+6.67%</span> from S1 ($37.27) and <span class="pos">+2.27%</span> from the Bull Pivot ($38.88).</li>
+    <li>Balanced ladder: one strike near spot ($39.76), one near S1 ($37.27), one near S2 ($34.50), plus a deeper reference near S3 ($32.89), keeping assignment prices spread across support.</li>
+    <li>Drawdown context: SOXL is -86.83% below ATH and +61.56% above its 52-week low of $24.61; leveraged-ETF decay means assignment risk is larger than for unleveraged SOX exposure.</li>
+  </ul>
+
+  <h2>Component breadth</h2>
+  <p class="sub" style="margin-bottom:8px">5 of 12 top names up on the day · 9 of 12 above SMA20 · 3 of 12 above SMA50 · 3 of 12 above SMA200. Weakest: INTC (-0.74%), AMAT (-0.65%), ASML (-0.39%). Strongest: NVDA (+1.10%), QCOM (+0.76%), TXN (+0.40%).</p>
+  <table>
+    <tr><th>Ticker</th><th>Last</th><th>1D</th><th>1M</th><th>YTD</th><th>ATH DD</th><th>RSI</th><th>&gt;20 / &gt;50 / &gt;200 SMA</th></tr>
+    <tr><td><b>NVDA</b></td><td>$142.36</td><td><span class="pos">+1.10%</span></td><td><span class="neg">-8.38%</span></td><td><span class="neg">-23.67%</span></td><td>-41.50%</td><td>47.8</td><td><span class="pos">Y</span> / <span class="neg">N</span> / <span class="neg">N</span></td></tr><tr><td><b>AVGO</b></td><td>$400.60</td><td><span class="pos">+0.24%</span></td><td><span class="pos">+33.05%</span></td><td><span class="pos">+15.75%</span></td><td>-19.07%</td><td>67.1</td><td><span class="pos">Y</span> / <span class="pos">Y</span> / <span class="pos">Y</span></td></tr><tr><td><b>MU</b></td><td>$769.62</td><td><span class="neg">-0.18%</span></td><td><span class="pos">+22.20%</span></td><td><span class="pos">+169.65%</span></td><td>-38.68%</td><td>51.0</td><td><span class="pos">Y</span> / <span class="neg">N</span> / <span class="neg">N</span></td></tr><tr><td><b>AMD</b></td><td>$486.10</td><td><span class="neg">-0.31%</span></td><td><span class="pos">+17.62%</span></td><td><span class="pos">+126.98%</span></td><td>-26.18%</td><td>52.8</td><td><span class="pos">Y</span> / <span class="pos">Y</span> / <span class="pos">Y</span></td></tr><tr><td><b>INTC</b></td><td>$57.57</td><td><span class="neg">-0.74%</span></td><td><span class="pos">+5.05%</span></td><td><span class="pos">+56.02%</span></td><td>-59.56%</td><td>47.2</td><td><span class="pos">Y</span> / <span class="neg">N</span> / <span class="neg">N</span></td></tr><tr><td><b>TSM</b></td><td>$349.98</td><td><span class="pos">+0.04%</span></td><td><span class="pos">+0.22%</span></td><td><span class="pos">+15.17%</span></td><td>-28.21%</td><td>47.9</td><td><span class="pos">Y</span> / <span class="neg">N</span> / <span class="neg">N</span></td></tr><tr><td><b>ASML</b></td><td>$1,359.70</td><td><span class="neg">-0.39%</span></td><td><span class="pos">+1.77%</span></td><td><span class="pos">+27.09%</span></td><td>-32.01%</td><td>48.6</td><td><span class="pos">Y</span> / <span class="neg">N</span> / <span class="neg">N</span></td></tr><tr><td><b>QCOM</b></td><td>$165.43</td><td><span class="pos">+0.76%</span></td><td><span class="pos">+0.28%</span></td><td><span class="neg">-3.29%</span></td><td>-36.35%</td><td>51.6</td><td><span class="pos">Y</span> / <span class="neg">N</span> / <span class="neg">N</span></td></tr><tr><td><b>TXN</b></td><td>$294.88</td><td><span class="pos">+0.40%</span></td><td><span class="pos">+14.10%</span></td><td><span class="pos">+69.97%</span></td><td>-11.72%</td><td>54.3</td><td><span class="pos">Y</span> / <span class="pos">Y</span> / <span class="pos">Y</span></td></tr><tr><td><b>AMAT</b></td><td>$300.15</td><td><span class="neg">-0.65%</span></td><td><span class="neg">-7.29%</span></td><td><span class="pos">+16.80%</span></td><td>-59.42%</td><td>42.2</td><td><span class="neg">N</span> / <span class="neg">N</span> / <span class="neg">N</span></td></tr><tr><td><b>LRCX</b></td><td>$180.61</td><td><span class="neg">-0.37%</span></td><td><span class="neg">-7.93%</span></td><td><span class="pos">+5.51%</span></td><td>-58.81%</td><td>42.2</td><td><span class="neg">N</span> / <span class="neg">N</span> / <span class="neg">N</span></td></tr><tr><td><b>KLAC</b></td><td>$140.24</td><td><span class="neg">-0.23%</span></td><td><span class="pos">+4.93%</span></td><td><span class="pos">+15.42%</span></td><td>-54.37%</td><td>46.9</td><td><span class="neg">N</span> / <span class="neg">N</span> / <span class="neg">N</span></td></tr>
+  </table>
+
+  <h2>Read</h2>
+  <ul>
+    <li>SOXL $39.76 (<span class="neg">-0.72%</span>) is <span class="pos">+2.27%</span> versus its Bull Pivot ($38.88) and trading between PP (38.88) and R1 (41.65); it remains past Stage 5 at -86.83% from ATH.</li>
+    <li>SOX 9,836.15 (<span class="pos">+0.05%</span>) is between PP (9,729.41) and R1 (9,959.50).</li>
+    <li>Breadth is mixed intraday: 5 of 12 components are higher (NVDA, AVGO, TSM, QCOM, TXN). Weakest: INTC (-0.74%), AMAT (-0.65%), ASML (-0.39%). Strongest: NVDA (+1.10%), QCOM (+0.76%), TXN (+0.40%).</li>
+  </ul>
+
+  <footer>Data: TradingView quotes, with daily history from Yahoo Finance chart API daily bars (fallback after the TradingView daily quota was exceeded) for indicators and pivots. Snapshot 10:25 MST, Dec 24, 2026. Christmas Eve early close is 1:00 PM ET. Intraday values change until the close. Informational only, not investment advice. No alerts created.</footer>
+</main>
+</body>
+</html>
