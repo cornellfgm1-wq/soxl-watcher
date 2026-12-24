@@ -88,5 +88,11 @@
     "date": "2026-12-24",
     "kind": "intraday",
     "file": "2026-12-24-intraday.html"
+  },
+  {
+    "id": "2026-12-24-close",
+    "date": "2026-12-24",
+    "kind": "close",
+    "file": "2026-12-24-close.html"
   }
 ]
