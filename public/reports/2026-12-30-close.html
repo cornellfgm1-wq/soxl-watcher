@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOXL Market Close — SOX Components Analysis (Dec 30, 2026)</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; margin: 20px; background: #0f1115; color: #e0e0e0; line-height: 1.55; }
+h1, h2 { color: #4fc3f7; margin-top: 1.2em; }
+.container { max-width: 1100px; margin: auto; }
+.chart-container { background: #1a1d24; padding: 15px; border-radius: 8px; margin-bottom: 20px; }
+table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+th, td { padding: 8px 12px; text-align: left; border-bottom: 1px solid #333; }
+th { background: #252a33; }
+.note { font-size: 0.9em; color: #aaa; margin-top: 10px; }
+.levels { display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 20px; }
+.level-box { background: #1a1d24; padding: 12px 16px; border-radius: 6px; min-width: 170px; }
+.support { border-left: 4px solid #4caf50; }
+.resistance { border-left: 4px solid #f44336; }
+.pivot { border-left: 4px solid #ff9800; border-bottom: 4px solid #ff9800; }
+.positive { color: #4caf50; }
+.negative { color: #f44336; }
+.badge { background: #e91e63; padding: 4px 10px; border-radius: 4px; font-size: 0.85em; font-weight: bold; }
+.bull { color: #ff9800; font-weight: bold; }
+.two { display: flex; gap: 20px; flex-wrap: wrap; }
+.two > div { flex: 1 1 380px; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>SOXL Market Close Deep Dive — SOX Components</h1>
+<p><span class="badge">MARKET CLOSE</span> Wednesday, December 30, 2026 · Post-close data as of 4:00 PM EST / 2:00 PM MST · Prepared by SOXL Watcher</p>
+
+<p><strong>SOXL close:</strong> $35.42 <span class="negative">−$1.78 (−4.78%)</span> · Prev close (Dec 29) $37.20 · Open $37.86 · Day range $34.57–$38.17 · Volume ~155.8M<br>
+<strong>SOX close:</strong> 9,491.35 <span class="negative">−143.45 (−1.49%)</span> · Prev close 9,634.80 · Day range 9,418.35–9,714.92</p>
+<p class="note">Source: Yahoo Finance chart API daily and 5-minute bars (SOXL, ^SOX and component regular-session bars), closing values for Wed Dec 30, 2026. This is a fallback: TradingView was unavailable this run because the TradingView MCP daily tool quota was exceeded. Yahoo’s daily series includes the Tue Dec 29 bar (SOXL $37.20, SOX 9,634.80), which matches the prior close report. The prior session is Tuesday Dec 29. The next session is Thursday Dec 31, 2026.</p>
+
+<div class="chart-container">
+<canvas id="soxlChart" height="120"></canvas>
+<p class="note">Chart: Recent sessions (last 16 trading days) · Interactive (hover for values) · Labeled S/R and Bull Pivot for the next session (Thu Dec 31)</p>
+</div>
+
+<div class="levels">
+<div class="level-box support"><strong>Near Support</strong><br>34.57 (today’s low)<br>33.94 (next-session S1)<br>32.45 (next-session S2)</div>
+<div class="level-box resistance"><strong>Near Resistance</strong><br>36.05 (next-session Bull Pivot)<br>37.54 (next-session R1)<br>38.17 (today’s high)</div>
+<div class="level-box pivot"><strong>Bull Pivot</strong><br><span class="bull">~36.05</span><br>Classic (H+L+C)/3 from Dec 30<br>Method: classic pivot</div>
+</div>
+
+<h2>Top SOX Components — Weights &amp; Day Performance</h2>
+<p>Weights approximate from Nasdaq SOX methodology and recent fact sheets / SOXX holdings (caps: largest ~12%, second ~10%, third ~8%, others ≤4%), carried over from the Dec 29 close report. Weights drift with prices between quarterly rebalances. Concentration risk high — top 3 often &gt;25–30% combined.</p>
+<table>
+<thead>
+<tr><th>Ticker</th><th>Approx Weight</th><th>Close / Day Move</th><th>Relative Notes</th><th>Influence on SOX/SOXL</th></tr>
+</thead>
+<tbody>
+<tr><td>NVDA</td><td>~11–12%</td><td>$136.67 <span class="negative">−2.46%</span></td><td>Second-weakest of the 12; closed in the lower part of its 135.24–140.48 range, just above SMA20 (135.53)</td><td>Largest weight; major drag</td></tr>
+<tr><td>AVGO</td><td>~9–10%</td><td>$393.69 <span class="negative">−1.08%</span></td><td>Slipped below Tuesday’s low but remains above SMA20, SMA50 and SMA200, with the highest RSI of the group (62.5)</td><td>Large-cap drag</td></tr>
+<tr><td>MU</td><td>~7.5–8.5%</td><td>$698.22 <span class="negative">−1.98%</span></td><td>Fell below Tuesday’s 708.87 low and closed near its 694.16 session low, below SMA20, SMA50 and SMA200</td><td>Notable drag</td></tr>
+<tr><td>AMD</td><td>~4.5–5%</td><td>$473.05 <span class="negative">−0.82%</span></td><td>Third-smallest decline; faded from a 487.99 high to close in the lower part of its range, still above SMA20 and SMA200</td><td>Mild drag</td></tr>
+<tr><td>TSM</td><td>~4%</td><td>$341.38 <span class="negative">−0.35%</span></td><td>Smallest decline of the 12; closed near its 339.95 session low and below SMA20 (345.07)</td><td>Mild drag</td></tr>
+<tr><td>INTC</td><td>~4–5%</td><td>$56.57 <span class="negative">−1.62%</span></td><td>Closed in the lower part of its 56.20–58.18 range and slipped just below SMA20 (56.82)</td><td>Moderate drag</td></tr>
+<tr><td>ASML</td><td>≤4%</td><td>$1,367.67 <span class="negative">−0.55%</span></td><td>Second-smallest decline; closed in the lower part of its 1,362.00–1,385.00 range, still above SMA20</td><td>Mild drag from equipment</td></tr>
+<tr><td>QCOM</td><td>≤4%</td><td>$160.38 <span class="negative">−1.66%</span></td><td>Closed in the lower part of its 159.38–164.49 range, just below SMA20 (160.55)</td><td>Moderate drag</td></tr>
+<tr><td>TXN</td><td>≤4%</td><td>$287.08 <span class="negative">−1.69%</span></td><td>Slipped below SMA50 (289.08) but remains above SMA20 and SMA200</td><td>Moderate drag</td></tr>
+<tr><td>AMAT</td><td>≤4%</td><td>$291.13 <span class="negative">−2.32%</span></td><td>Third-weakest; below SMA20, SMA50 and SMA200, with the lowest RSI of the group (40.4)</td><td>Notable drag from equipment</td></tr>
+<tr><td>LRCX</td><td>≤4%</td><td>$175.84 <span class="negative">−2.97%</span></td><td>Weakest of the 12; closed near its 174.77 session low and below SMA20, SMA50 and SMA200</td><td>Notable drag from equipment</td></tr>
+<tr><td>KLAC</td><td>≤4%</td><td>$137.29 <span class="negative">−1.53%</span></td><td>Finished in the lower part of its 135.94–140.13 range; still below SMA20</td><td>Moderate drag from equipment</td></tr>
+</tbody>
+</table>
+<p class="note">Breadth: 0 of 12 tracked names closed higher and 12 closed lower, all of them below their Tuesday lows. Least weak: TSM −0.35%, ASML −0.55%, AMD −0.82%. Weakest: LRCX −2.97%, NVDA −2.46%, AMAT −2.32%. 5 of 12 closed above their SMA20, 1 of 12 above SMA50 (AVGO), 3 of 12 above SMA200 (AVGO, AMD, TXN). It was the second straight session with all 12 lower; most names opened slightly higher and faded into the afternoon. SOXL’s −4.78% close is about 3.2× the SOX −1.49% move, a bit more than the 3× daily leverage.</p>
+
+<h2>ATH Drawdown &amp; Strategy Stage</h2>
+<table>
+<thead><tr><th>Strategy Stage</th><th>Drawdown from ATH</th><th>Level Price</th><th>Close vs Level</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td>Stage 1</td><td>−30%</td><td>$211.40</td><td>−83.25% vs level</td><td>Reached</td></tr>
+<tr><td>Stage 2</td><td>−40%</td><td>$181.20</td><td>−80.45% vs level</td><td>Reached</td></tr>
+<tr><td>Stage 3</td><td>−50%</td><td>$151.00</td><td>−76.54% vs level</td><td>Reached</td></tr>
+<tr><td>Stage 4</td><td>−60%</td><td>$120.80</td><td>−70.68% vs level</td><td>Reached</td></tr>
+<tr><td>Stage 5</td><td>−70%</td><td>$90.60</td><td>−60.91% vs level</td><td>Reached</td></tr>
+<tr><td><b>Current close</b></td><td><b>−88.27%</b></td><td><b>$35.42</b></td><td>−60.91% vs −70% level</td><td><b>Past Stage 5</b></td></tr>
+</tbody>
+</table>
+<p class="note">Stage levels = split-adjusted ATH $302.00 (Jun 22, 2026) × (1 − drawdown). At the $35.42 close, SOXL is −88.27% below ATH and −60.91% below the Stage 5 (−70%) level of $90.60; it is +43.93% above its 52-week low of $24.61 (Nov 25).</p>
+
+<h2>Classic Pivots for the Next Session (from Dec 30 H/L/C)</h2>
+<div class="two">
+<div>
+<p><b>SOXL</b> — close $35.42 · next-session PP $36.05</p>
+<table><thead><tr><th>Level</th><th>Price</th><th>Close vs Level</th><th>Position</th></tr></thead><tbody>
+<tr><td>R3</td><td>$41.14</td><td>−13.90%</td><td>Close below</td></tr>
+<tr><td>R2</td><td>$39.65</td><td>−10.67%</td><td>Close below</td></tr>
+<tr><td>R1</td><td>$37.54</td><td>−5.65%</td><td>Close below</td></tr>
+<tr style="background:#2a2218;font-weight:bold"><td>PP (Bull Pivot)</td><td>$36.05</td><td>−1.75%</td><td>Close below</td></tr>
+<tr><td>S1</td><td>$33.94</td><td>+4.36%</td><td>Close above</td></tr>
+<tr><td>S2</td><td>$32.45</td><td>+9.15%</td><td>Close above</td></tr>
+<tr><td>S3</td><td>$30.34</td><td>+16.74%</td><td>Close above</td></tr>
+</tbody></table>
+</div>
+<div>
+<p><b>SOX</b> — close 9,491.35 · next-session PP 9,541.54</p>
+<table><thead><tr><th>Level</th><th>Price</th><th>Close vs Level</th><th>Position</th></tr></thead><tbody>
+<tr><td>R3</td><td>9,961.30</td><td>−4.72%</td><td>Close below</td></tr>
+<tr><td>R2</td><td>9,838.11</td><td>−3.52%</td><td>Close below</td></tr>
+<tr><td>R1</td><td>9,664.73</td><td>−1.79%</td><td>Close below</td></tr>
+<tr style="background:#2a2218;font-weight:bold"><td>PP (Bull Pivot)</td><td>9,541.54</td><td>−0.53%</td><td>Close below</td></tr>
+<tr><td>S1</td><td>9,368.16</td><td>+1.31%</td><td>Close above</td></tr>
+<tr><td>S2</td><td>9,244.97</td><td>+2.67%</td><td>Close above</td></tr>
+<tr><td>S3</td><td>9,071.59</td><td>+4.63%</td><td>Close above</td></tr>
+</tbody></table>
+</div>
+</div>
+<p class="note">Classic formula: PP = (H+L+C)/3; R1 = 2·PP−L; S1 = 2·PP−H; R2 = PP+(H−L); S2 = PP−(H−L); R3 = H+2·(PP−L); S3 = L−2·(H−PP). Source bar: Wed Dec 30, 2026 daily bar (SOXL H $38.17, L $34.57, C $35.42; SOX H 9,714.92, L 9,418.35, C 9,491.35). The next session is Thursday Dec 31, 2026. For reference, today’s session pivots from the Tue Dec 29 bar, as published in the Dec 29 close report, were SOXL PP $37.65, R1 $38.63, S1 $36.21, S2 $35.23, S3 $33.79; SOXL closed below that Bull Pivot (−5.92%) and below that S1, but held just above that S2. SOX session pivots from Dec 29 were PP 9,674.82, R1 9,749.46, S1 9,560.16, S2 9,485.52; SOX closed below that Bull Pivot and that S1, just above that S2.</p>
+
+<h2>Market Close Synthesis &amp; Key Levels</h2>
+<p>SOXL is the 3× daily leveraged ETF on the SOX. On Wednesday SOXL opened at $37.86, a gap of +1.77% from Tuesday’s $37.20 close, and printed the day’s high of $38.17 in the opening 9:30 AM ET bar (7:30 AM MST). The early bounce failed below today’s session Bull Pivot ($37.65, from the Dec 29 bar) and SOXL faded through the morning, breaking below today’s session S1 of $36.21 in the 10:35 AM ET bar (8:35 AM MST). It traded mostly between $35.56 and $36.16 from late morning into early afternoon, slipped below today’s session S2 of $35.23 around 1:10 PM ET (11:10 AM MST), and printed the day’s low of $34.57 in the 2:40 PM ET bar (12:40 PM MST). A late bounce lifted it to settle at $35.42, −4.78% on the day and back above that S2. The close sits 24% of the way from the day’s low to its high, below Tuesday’s low of $36.66 and below the next-session Bull Pivot ($36.05). The SOX fell 1.49% to 9,491.35 and closed 25% of the way up its 9,418.35–9,714.92 range, below its next-session Bull Pivot of 9,541.54 and below the session Bull Pivot of 9,674.82 from Tuesday’s bar. The morning intraday report had SOXL at $35.98 (−3.29%) at 10:27 MST (12:27 PM ET), so the decline deepened into the afternoon before a partial late recovery.</p>
+<p>Trend context: SOXL remained below its SMA20 ($37.75), EMA20 ($40.01), SMA50 ($52.99) and SMA200 ($120.76). RSI(14) is 42.6, and MACD (−4.09) is still above its signal line (−5.63). The SOX slipped just below its SMA20 (9,494.64) and below its EMA20 (9,616.59), SMA50 (9,878.75) and SMA200 (11,105.43), with RSI 47.7. Over the past week (five sessions, vs the Dec 22 close) SOXL is −7.16% and over the past month (21 sessions, vs the Nov 30 close) −10.56%, while the SOX is −1.77% on the week and +0.56% on the month. SPY fell 0.90% to $729.61, so semiconductors underperformed the broader market again. SOXL volume of ~155.8M was about 13% above Tuesday’s.</p>
+<p>Near-term, support is today’s low of $34.57, then next-session S1 at $33.94 and next-session S2 at $32.45. Resistance is the next-session Bull Pivot at $36.05, then next-session R1 at $37.54 and today’s high of $38.17. The next-session Bull Pivot at ~$36.05 is the bias line for Thursday Dec 31 (the last session of 2026): a move back above it would begin to repair two days of losses, while a break of today’s low and S1 would put the $32.45 area (next-session S2) in play.</p>
+<p><strong>Risks:</strong> High concentration in top names (especially NVDA/AVGO/MU); daily 3× reset and volatility decay; semiconductor cycle and AI-demand sensitivity; a second straight session with all 12 tracked components lower, led by LRCX, NVDA and AMAT; SOXL closed below SMA20, EMA20, SMA50 and SMA200 and below Tuesday’s low. Year-end holiday trading can bring thinner liquidity and sharper moves.</p>
+
+<h2>Wheel Notebook Balanced Puts</h2>
+<p class="note" style="margin-bottom:8px">Reference strikes for balanced cash-secured SOXL puts, anchored to today’s close ($35.42) and the next-session classic support pivots from the Dec 30 bar. Strikes are reference levels, not trade recommendations; option premiums were not pulled for this report.</p>
+<table>
+<thead><tr><th>Reference</th><th>Put strike</th><th>Anchor</th><th>Distance from spot</th><th>Cash secured</th></tr></thead>
+<tbody>
+<tr><td>Near spot</td><td>$35.00</td><td>close 35.42</td><td>1.19% OTM</td><td>$3,500 per contract</td></tr>
+<tr><td>Near S2</td><td>$32.50</td><td>S2 32.45</td><td>8.24% OTM</td><td>$3,250 per contract</td></tr>
+<tr><td>Near S3</td><td>$30.50</td><td>S3 30.34</td><td>13.89% OTM</td><td>$3,050 per contract</td></tr>
+<tr><td>Deeper reference</td><td>$29.00</td><td>below next-session S3 30.34</td><td>18.13% OTM</td><td>$2,900 per contract</td></tr>
+</tbody>
+</table>
+<ul>
+<li>Close $35.42 sits <span class="positive">+4.36%</span> from next-session S1 ($33.94) and <span class="negative">−1.75%</span> from the next-session Bull Pivot ($36.05).</li>
+<li>Balanced ladder: one strike near the close ($35.42), one near next-session S2 ($32.45), one near next-session S3 ($30.34), plus a deeper reference below S3, keeping assignment prices spread across support.</li>
+<li>Drawdown context: SOXL is −88.27% below ATH and +43.93% above its 52-week low of $24.61; leveraged-ETF decay means assignment risk is larger than for unleveraged SOX exposure.</li>
+</ul>
+<p class="note">Data compiled from Yahoo Finance daily and 5-minute bars for SOXL, SOX and component closes, used as a fallback because TradingView was unavailable (daily MCP quota exceeded). Weights approximate from methodology and recent holdings as in prior close reports. Closing data as of the 4:00 PM ET / 2:00 PM MST close, Dec 30, 2026. Not investment advice. Levels are technical references only. No alerts created.</p>
+</div>
+
+<script>
+const ctx = document.getElementById('soxlChart').getContext('2d');
+const labels = ["Dec 8", "Dec 9", "Dec 10", "Dec 11", "Dec 14", "Dec 15", "Dec 16", "Dec 17", "Dec 18", "Dec 21", "Dec 22", "Dec 23", "Dec 24", "Dec 28", "Dec 29", "Dec 30"];
+const data = [32.65, 36.05, 30.56, 33.73, 30.71, 30.14, 35.96, 45.1, 45.27, 44.24, 38.15, 40.05, 38.77, 39.64, 37.2, 35.42];
+
+new Chart(ctx, {
+  type: 'line',
+  data: {
+    labels: labels,
+    datasets: [{
+      label: 'SOXL Close',
+      data: data,
+      borderColor: '#4fc3f7',
+      backgroundColor: 'rgba(79, 195, 247, 0.1)',
+      tension: 0.2,
+      pointRadius: 4,
+      fill: true
+    }]
+  },
+  options: {
+    responsive: true,
+    plugins: {
+      legend: { labels: { color: '#e0e0e0' } },
+      tooltip: { mode: 'index', intersect: false }
+    },
+    scales: {
+      x: { ticks: { color: '#aaa' }, grid: { color: '#333' } },
+      y: { ticks: { color: '#aaa' }, grid: { color: '#333' }, min: 24 }
+    }
+  },
+  plugins: [{
+    id: 'srLines',
+    beforeDraw: (chart) => {
+      const { ctx, chartArea: { top, bottom, left, right }, scales: { y } } = chart;
+      const levels = [
+        { value: 33.94, color: '#4caf50', label: 'Support 33.94' },
+        { value: 34.57, color: '#4caf50', label: 'Support 34.57' },
+        { value: 36.05, color: '#ff9800', label: 'Bull Pivot 36.05' },
+        { value: 37.54, color: '#f44336', label: 'Res 37.54' },
+        { value: 38.17, color: '#f44336', label: 'Res 38.17' }
+      ];
+      levels.forEach(lvl => {
+        const yPos = y.getPixelForValue(lvl.value);
+        if (yPos >= top && yPos <= bottom) {
+          ctx.save();
+          ctx.strokeStyle = lvl.color;
+          ctx.setLineDash([5, 5]);
+          ctx.lineWidth = 1.5;
+          ctx.beginPath();
+          ctx.moveTo(left, yPos);
+          ctx.lineTo(right, yPos);
+          ctx.stroke();
+          ctx.fillStyle = lvl.color;
+          ctx.font = '12px system-ui';
+          ctx.fillText(lvl.label, left + 8, yPos - 4);
+          ctx.restore();
+        }
+      });
+    }
+  }]
+});
+</script>
+</body>
+</html>
