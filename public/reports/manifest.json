@@ -136,5 +136,11 @@
     "date": "2026-12-31",
     "kind": "intraday",
     "file": "2026-12-31-intraday.html"
+  },
+  {
+    "id": "2026-12-31-close",
+    "date": "2026-12-31",
+    "kind": "close",
+    "file": "2026-12-31-close.html"
   }
 ]
